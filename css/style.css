@@ -730,6 +730,32 @@ p { margin: 0 0 1.1em; }
 
 .page-404 { min-height: 55vh; display: flex; align-items: center; }
 
+/* ---------- Bandeau cartes cadeaux (Noël) ----------
+   Fin bandeau sombre sous l'en-tête, sur l'accueil et la page Ateliers.
+   Pour le retirer après les fêtes : supprimer le bloc <aside class="bandeau-cadeau"> des deux pages. */
+
+.bandeau-cadeau {
+  background: var(--encre);
+  color: var(--porcelaine);
+}
+.bandeau-cadeau-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 28px;
+  padding-block: 16px;
+  text-align: center;
+}
+.bandeau-cadeau p { margin: 0; max-width: 46em; }
+.bandeau-cadeau strong { font-weight: 600; }
+.bandeau-cadeau .bouton {
+  color: var(--encre);
+  background: var(--porcelaine);
+  border-color: var(--porcelaine);
+}
+.bandeau-cadeau .bouton:hover { color: var(--porcelaine); background: transparent; border-color: var(--porcelaine); }
+
 /* ---------- Animations discrètes ----------
    Fondu léger au chargement (haut de page) et au défilement (.reveal).
    Désactivées si le visiteur a demandé moins d'animations. */
